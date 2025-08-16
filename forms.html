@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Form</title>
+</head>
+<body>
+    <form action="">
+        <label>Enter Your Name:</label>
+        <input type="text" name="name" placeholder="Enter your name">
+        <br><br>
+
+        <label>Enter Your Email:</label>
+        <input type="email" name="email" placeholder="enter your email">
+        <br><br>
+        <label>Enter Your Password:</label>
+        <input type="password" name="password">
+        <br><br>
+        <label>Enter Your address:</label>
+        <textarea name="address" value="address"></textarea>
+        <br><br>
+        <label>Enter Your Gender:</label>
+        Male<input type="radio"  name="gender" value="male">
+        Female<input type="radio"  name="gender" value="female">
+        <br><br>
+        <input type="reset" value="reset">
+        <br><br>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+        <br><br>
+        <label for="time">Date</label>
+        <input type="time" id="time" name="time" required>
+        <br><br>
+        <label for="Website">Enter your website</label>
+        <input type="url" id="website" name="website" required>
+        <br><br>
+        <input type="submit" value="register">
+        <br><br><br>
+
+        <label for="fruits"> choose a fruit</label>
+        <select name="fruits" id="fruits">
+            <option value="apple">Apple</option>
+            <option value="banana">Banana</option>
+        </select>
+        <br><br><br>
+
+        <label for="comments">Your cooments</label>
+        <textarea name="comments" name="comments" rows="10",cols="10">Enter a your comments
+        </textarea>
+        <br><br><br>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"> <!--name: used fro backend purpose and id is used for styling purpose-->
+        </fieldset>
+        <br><br><br>
+
+        <fieldset>
+            <legend>College Information</legend>
+            <label for="collegename">College Name</label>
+            <input type="text" name="collegename">
+            <label for="yop">Year of passout</label>
+            <input type="number" name="yop">
+        </fieldset>
+    </form>
+</body>
+</html>

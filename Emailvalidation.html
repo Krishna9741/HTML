@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Email Validation</title>
+</head>
+<body>
+    <label>Email:</label>
+    <input type="email" required><br><br>
+    <button type="submit">Submit</button><br><br>
+    <label>Email: </label> 
+    <input type="email" pattern=".+@Kodnest\.com" required><br><br>   <!--.+means it is compulsory have these letters-->
+    <button type="submit">Submit</button>                            <!--\ : escape characer-->
+
+
+    <label for="">Email</label>
+    <input type="email" pattern="[a-z0-9._%+-]+@[a-z0-9._]+\.[a-z]{2,}$" required><br><br>
+    <button>Submit</button>
+</body>
+</html>
